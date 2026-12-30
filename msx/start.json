@@ -1,0 +1,5 @@
+{
+  "name": "Домой",
+  "version": "6.1.0",
+  "parameter": "content:https://moukpu.github.io/msx/home.json"
+}

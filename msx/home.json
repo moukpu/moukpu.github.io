@@ -1,0 +1,67 @@
+{
+  "type": "pages",
+  "transparent": true,
+  "background": "https://moukpu.github.io/msx/home-lite.jpg",
+  "pages": [
+    {
+      "items": [
+        {
+          "id": "qino",
+          "layout": "0,3,3,2",
+          "offset": "0.15,0.12,-0.3,-0.38",
+          "round": true,
+          "color": "rgba(0,0,0,0)",
+          "image": "https://moukpu.github.io/msx/qino.png",
+          "action": "execute:http://127.0.0.1:56789/apps/QINO"
+        },
+        {
+          "id": "youtube",
+          "layout": "3,3,3,2",
+          "offset": "0.15,0.12,-0.3,-0.38",
+          "round": true,
+          "color": "rgba(0,0,0,0)",
+          "image": "https://moukpu.github.io/msx/youtube.png",
+          "action": "execute:http://127.0.0.1:56789/apps/YouTube"
+        },
+        {
+          "id": "netflix",
+          "layout": "6,3,3,2",
+          "offset": "0.15,0.12,-0.3,-0.38",
+          "round": true,
+          "color": "rgba(0,0,0,0)",
+          "image": "https://moukpu.github.io/msx/netflix.png",
+          "action": "execute:http://127.0.0.1:56789/apps/Netflix"
+        },
+        {
+          "id": "tv",
+          "layout": "9,3,3,2",
+          "offset": "0.15,0.12,-0.3,-0.38",
+          "alignment": "center",
+          "round": true,
+          "title": "Эфир",
+          "icon": "live-tv",
+          "color": "msx-glass",
+          "action": "exit"
+        },
+        {
+          "layout": "0,0,6,1",
+          "type": "space",
+          "color": "rgba(0,0,0,0)",
+          "headline": "Домой",
+          "live": {
+            "type": "lifetime",
+            "headline": "{now:time:hh:mm}"
+          }
+        },
+        {
+          "layout": "9,0,3,1",
+          "title": "Меню MSX",
+          "color": "msx-glass",
+          "alignment": "center",
+          "action": "menu",
+          "round": true
+        }
+      ]
+    }
+  ]
+}
